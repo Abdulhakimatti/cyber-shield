@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فاحص كلمة المرور | دَرْع</title>
+<link href="css/bootstrap.rtl.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Almarai:wght@400;700&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+ <div class="container">
+  <a class="navbar-brand" href="index.html">🛡️ دَرْع</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="القائمة"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="nav">
+   <ul class="navbar-nav ms-auto">
+    <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+    <li class="nav-item"><a class="nav-link" href="checker.html">فاحص كلمة المرور</a></li>
+    <li class="nav-item"><a class="nav-link" href="tips.html">نصائح الأمان</a></li>
+    <li class="nav-item"><a class="nav-link" href="quiz.html">اختبر نفسك</a></li>
+    <li class="nav-item"><a class="nav-link" href="about.html">عن المشروع</a></li>
+   </ul>
+  </div>
+ </div>
+</nav>
+<section class="section"><div class="container">
+ <h1 class="mb-2">فاحص كلمة المرور</h1>
+ <p class="mb-4">لا تُرسل كلمة مرورك لأي خادم. عند فحص التسريب يُرسل فقط أول 5 رموز من بصمتها (SHA-1) إلى خدمة Have I Been Pwned.</p>
+ <div class="row g-4">
+  <div class="col-lg-7">
+   <div class="card card-accent"><div class="card-body p-4">
+    <label for="pw" class="form-label fw-bold">اكتب كلمة المرور</label>
+    <div class="input-group mb-3">
+     <input type="password" id="pw" class="form-control form-control-lg" autocomplete="off" dir="ltr">
+     <button class="btn btn-outline-secondary" type="button" id="toggle">إظهار</button>
+    </div>
+    <div class="progress meter mb-2" role="progressbar" aria-label="قوة كلمة المرور"><div id="bar" class="progress-bar" style="width:0%"></div></div>
+    <p id="strength" class="fw-bold mb-3">اكتب كلمة المرور لتبدأ</p>
+    <ul id="rules" class="list-unstyled small mb-4"></ul>
+    <button class="btn btn-alert" id="leakBtn" type="button">افحص التسريب</button>
+    <div id="leakOut" class="result-box mt-3 d-none" aria-live="polite"></div>
+   </div></div>
+  </div>
+  <div class="col-lg-5">
+   <div class="card card-alert"><div class="card-body p-4">
+    <h2 class="h5">مولّد كلمات المرور</h2>
+    <label for="len" class="form-label">الطول: <span id="lenVal">16</span></label>
+    <input type="range" class="form-range" id="len" min="8" max="32" value="16">
+    <div class="form-check"><input class="form-check-input" type="checkbox" id="sym" checked><label class="form-check-label" for="sym">رموز خاصة</label></div>
+    <button class="btn btn-main my-3" id="gen" type="button">ولّد كلمة مرور</button>
+    <div class="input-group"><input type="text" id="genOut" class="form-control" readonly dir="ltr"><button class="btn btn-outline-secondary" id="copy" type="button">نسخ</button></div>
+   </div></div>
+  </div>
+ </div>
+</div></section>
+<footer><div class="container text-center small">دَرْع — موقع توعوي عن تسريب البيانات والأمان الرقمي | المشروع النهائي</div></footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

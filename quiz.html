@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اختبر نفسك | دَرْع</title>
+<link href="css/bootstrap.rtl.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Almarai:wght@400;700&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+ <div class="container">
+  <a class="navbar-brand" href="index.html">🛡️ دَرْع</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="القائمة"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="nav">
+   <ul class="navbar-nav ms-auto">
+    <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+    <li class="nav-item"><a class="nav-link" href="checker.html">فاحص كلمة المرور</a></li>
+    <li class="nav-item"><a class="nav-link" href="tips.html">نصائح الأمان</a></li>
+    <li class="nav-item"><a class="nav-link" href="quiz.html">اختبر نفسك</a></li>
+    <li class="nav-item"><a class="nav-link" href="about.html">عن المشروع</a></li>
+   </ul>
+  </div>
+ </div>
+</nav>
+<section class="section"><div class="container" style="max-width:720px">
+ <h1 class="mb-3">اختبر وعيك الرقمي</h1>
+ <div class="card card-accent"><div class="card-body p-4">
+  <div class="d-flex justify-content-between small mb-2"><span id="qNum"></span><span id="qScore"></span></div>
+  <div class="progress mb-3" role="progressbar" aria-label="التقدم"><div id="qBar" class="progress-bar" style="background:#7B3FE4;width:0%"></div></div>
+  <h2 class="h5 mb-3" id="qText"></h2>
+  <div id="qOpts" class="d-grid gap-2"></div>
+  <p id="qWhy" class="mt-3 mb-0"></p>
+  <button id="qNext" class="btn btn-main mt-3 d-none" type="button">التالي</button>
+ </div></div>
+</div></section>
+<footer><div class="container text-center small">دَرْع — موقع توعوي عن تسريب البيانات والأمان الرقمي | المشروع النهائي</div></footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
